@@ -111,29 +111,9 @@
       "url": "https://courses.edx.org/certificates/6dd945a57c11438883feb18786a134c8"
     },
     {
-      "name": "Machine Learning Specialization",
-      "issuer": "DeepLearning.AI",
-      "url": "https://www.coursera.org/account/accomplishments/specialization/8LHELKLDP6ER"
-    },
-    {
       "name": "Associate Cloud Engineer Certification",
       "issuer": "Google",
       "url": "https://www.credly.com/badges/636b6b87-091f-4f49-ae37-f8a1bffab443/linked_in_profile"
-    },
-    {
-      "name": "Neural Networks and Deep Learning",
-      "issuer": "DeepLearning.AI",
-      "url": "https://www.coursera.org/account/accomplishments/records/E4XYT8P0DZNE"
-    },
-    {
-      "name": "Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization",
-      "issuer": "DeepLearning.AI",
-      "url": "https://www.coursera.org/account/accomplishments/verify/OYWFCNRESOX5"
-    },
-    {
-      "name": "Structuring Machine Learning Projects",
-      "issuer": "DeepLearning.AI",
-      "url": "https://www.coursera.org/account/accomplishments/verify/7OVZLBH2GUGT"
     },
     {
       "name": "Learn React",
@@ -146,9 +126,14 @@
       "url": "https://www.credly.com/badges/45ffe9d6-8fd8-43b5-aa43-cc7cafb35b72/public_url"
     },
     {
-      "name": "Convolutional Neural Networks",
+      "name": "Machine Learning Specialization",
       "issuer": "DeepLearning.AI",
-      "url": "https://www.coursera.org/account/accomplishments/verify/7P1X0YPHIKD4"
+      "url": "https://www.coursera.org/account/accomplishments/specialization/8LHELKLDP6ER"
+    },
+    {
+      "name": "Deep Learning Specialization",
+      "issuer": "DeepLearning.AI",
+      "url": "https://www.coursera.org/account/accomplishments/specialization/0D83N2WR8VUF"
     }
   ],
   "publications": [],
